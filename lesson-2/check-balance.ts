@@ -4,7 +4,7 @@ import { address } from "@solana/kit";
 const connection = connect("devnet");
 
 // Get the wallet address from the command line arguments
-const walletAddressString = process.argv[3];
+const walletAddressString = process.argv[2];
 if (!walletAddressString) {
   console.error("Please provide a wallet address as an argument");
   console.error("Usage: npx tsx check-balance.ts <wallet_address>");
